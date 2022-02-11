@@ -11,3 +11,6 @@ https://calver.org/overview.html#ubuntu
 **YY** will take the last two numbers of year.  
 **MINOR** will choose month as the first initial value.  
 **MICRO** means all the fixes.
+
+
+the first adopted version is `22.2.alpha.commit_hash`
