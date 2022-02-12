@@ -1,10 +1,11 @@
-use clang-format to format all the incoming commits
+#use clang-format to format all the incoming commits
 
-guideline:
+## guideline:
 - only format the lines you changed
 even if the original file is not well formated.
 
 
+## clang-format style
 .clang-format file was placed at the root of the directory .Usually the IDE will honor it,if not ,you can configure it with the following content.
 
 ```
