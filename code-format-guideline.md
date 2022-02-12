@@ -13,8 +13,8 @@ even if the original file is not well formated.
 AllowShortFunctionsOnASingleLine: None
 AllowShortIfStatementsOnASingleLine: true
 BasedOnStyle: LLVM
-BinPackParameters: false
 BinPackArguments: false
+BinPackParameters: false
 BreakBeforeBraces: Allman
 BreakConstructorInitializers: AfterColon
 ColumnLimit: 160
@@ -22,6 +22,9 @@ ConstructorInitializerAllOnOneLineOrOnePerLine: true
 ConstructorInitializerIndentWidth : 2
 ContinuationIndentWidth: 2
 MaxEmptyLinesToKeep: 2
+PointerAlignment: Middle
+SpacesInAngles: true
+SpacesInParentheses: true
 ...
 
 ```
