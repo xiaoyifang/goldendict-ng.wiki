@@ -1,4 +1,4 @@
-#use clang-format to format all the incoming commits
+# use clang-format to format all the incoming commits
 
 ## guideline:
 - only format the lines you changed
