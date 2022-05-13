@@ -8,6 +8,8 @@ even if the original file is not well formated.
 ## clang-format style
 .clang-format file was placed at the root of the directory .Usually the IDE will honor it,if not ,you can configure it with the following content.
 
+https://github.com/xiaoyifang/goldendict/blob/staged/.clang-format
+
 ```
 # Format Style Options - Created with Clang Power Tools
 ---
