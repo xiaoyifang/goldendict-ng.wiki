@@ -18,3 +18,8 @@ Official qt release does not support mp4. For someone who have the need to suppo
 [VS2019 build error U1077](https://0cch.com/2021/02/03/msvc-build-qt5.15.2-error/)
 
 [VS2019 patch](https://codereview.qt-project.org/c/qt/qtwebengine-chromium/+/321741)
+
+
+
+# how to add tts to goldendict in linux
+https://askubuntu.com/questions/458584/how-can-i-add-text-to-speech-to-goldendict
