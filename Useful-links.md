@@ -13,8 +13,6 @@ Official qt release does not support mp4. For someone who have the need to suppo
 
 
 
-## description about wildcard
-https://support.microsoft.com/en-us/office/examples-of-wildcard-characters-939e153f-bd30-47e4-a763-61897c87b3f4
 
 [Build qt 5.15](http://wiki.digitser.cn/en-US/qt/compile5.15.html)
 
@@ -28,3 +26,7 @@ https://support.microsoft.com/en-us/office/examples-of-wildcard-characters-939e1
 
 # how to add tts to goldendict in linux
 https://askubuntu.com/questions/458584/how-can-i-add-text-to-speech-to-goldendict
+
+
+# description about wildcard
+https://support.microsoft.com/en-us/office/examples-of-wildcard-characters-939e153f-bd30-47e4-a763-61897c87b3f4
