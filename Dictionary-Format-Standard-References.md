@@ -1,6 +1,6 @@
 # DSL (Dictionary Specification Language)
 
-Introduced by ABBYY-Lingvo8, mostly used by Russian community.
+Introduced by ABBYY-Lingvo8 (released circa 2002), mostly used by Russian community.
 
 The format is plain text, just open it.
 
