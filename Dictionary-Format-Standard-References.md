@@ -1,3 +1,11 @@
+# pyglossary
+
+has some doc about each one https://github.com/ilius/pyglossary#supported-formats
+
+# StarDict
+
+https://github.com/huzheng001/stardict-3/blob/master/dict/doc/StarDictFileFormat
+
 # DSL (Dictionary Specification Language)
 
 Introduced by ABBYY-Lingvo8 (LINGuist VOlume) (released circa 2002), mostly used by Russian community.
