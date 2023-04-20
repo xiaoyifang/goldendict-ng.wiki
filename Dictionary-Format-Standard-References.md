@@ -6,6 +6,10 @@ has some doc about each one https://github.com/ilius/pyglossary#supported-format
 
 https://github.com/huzheng001/stardict-3/blob/master/dict/doc/StarDictFileFormat
 
+# Slob (Aard 2)
+
+https://github.com/itkach/slob
+
 # DSL (Dictionary Specification Language)
 
 Introduced by ABBYY-Lingvo8 (LINGuist VOlume) (released circa 2002), mostly used by Russian community.
